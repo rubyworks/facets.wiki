@@ -1,0 +1,23 @@
+This "tip" simply adds core/facets to the load path so that methods can be more intuitively cherry picked.
+
+<pre>
+    require 'facets/meta/data.rb
+    $LOAD_PATH << Facets.__DIR__ + '/core/facets'
+</pre>
+
+Now you can do:
+
+<pre>
+    require 'kernel/with'
+    require 'symbol/to_proc'
+</pre>
+
+I'm not 100% sure this is the best idea, but YMMV.
+
+NOTE: In versions 2.8.x or less you could do the same thing via:
+
+<pre>
+    require 'facets-load'
+</pre>
+
+This file has been deprecated with v3.0+ as a YAGNI. Which explains the existence of this "tip", if you really do "need" it.
