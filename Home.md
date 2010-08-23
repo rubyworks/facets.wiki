@@ -1,19 +1,26 @@
 This is the OFFICIAL Ruby Facets Wiki Wiki.
 
-h2. Tips & Tricks
+## I Spy
+
+I Spy is a a series of explorations of various parts of Ruby Facets.
+
+[[I Spy, String#margin]]
+
+
+## Tips & Tricks
 
 [[TIP: Autoload CORE]]
 [[TIP: Add CORE to $LOAD_PATH]]
 
 
-h2. Contributing to Facets
+## Contributing to Facets
 
 The widely accepted practice of contributing to GitHub projects entails:
 
 * Fork rubyworks/facets
-* Create a topic branch: <code>git checkout -b my_fix</code>
+* Create a topic branch: `git checkout -b my_fix`
 * Make your changes
-* Push your branch: <code>git push origin my_fix</code>
+* Push your branch: `git push origin my_fix`
 * Open an Issue referencing your branch.
 * Please do not push to `master` on your fork!
 
