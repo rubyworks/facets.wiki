@@ -20,3 +20,20 @@ Want to see a cool trick? How about loading CORE methods automagically. It's lik
 
     end
 </pre>
+
+NOTE: In version 2.8.x and less, this was possible simply via:
+
+<pre>
+    require 'facets-live'
+</pre>
+
+As of version 3.0+ this has been deprecated for being a YAGNI. Which accounts for this "tip" if you still would like to do it.
+
+=== Super Secret Tip
+
+I moved the code into OpEsc, if you want a quick way to do this.
+
+<pre>
+    require 'facets/opesc'
+    OpEsc.autoload_facets
+</pre>
