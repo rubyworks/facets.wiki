@@ -5,7 +5,7 @@ This is the OFFICIAL Ruby Facets Wiki Wiki.
 I Spy is a a series of explorations of various parts of Ruby Facets.
 
 * [[I Spy, String#margin]]
-
+* [[I Spy, Integer#times_collect]]
 
 ## Tips & Tricks
 
