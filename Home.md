@@ -4,13 +4,13 @@ This is the OFFICIAL Ruby Facets Wiki Wiki.
 
 I Spy is a a series of explorations of various parts of Ruby Facets.
 
-[[I Spy, String#margin]]
+* [[I Spy, String#margin]]
 
 
 ## Tips & Tricks
 
-[[TIP: Autoload CORE]]
-[[TIP: Add CORE to $LOAD_PATH]]
+* [[TIP: Autoload CORE]]
+* [[TIP: Add CORE to $LOAD_PATH]]
 
 
 ## Contributing to Facets
