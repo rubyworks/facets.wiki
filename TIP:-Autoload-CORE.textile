@@ -31,9 +31,11 @@ As of version 3.0+ this has been deprecated for being a YAGNI. Which accounts fo
 
 h3. Super Secret Tip
 
-I moved the code into OpEsc, if you want a quick way to do this.
+I moved the code into 'facets/meta/data', if you really want a quick way to do this.
 
 <pre>
-    require 'facets/opesc'
-    OpEsc.autoload_facets
+    require 'facets/meta/data'
+    Facets.autoload_methods
 </pre>
+
+Now that's just some craziness, isn't it ;-)
