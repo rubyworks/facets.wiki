@@ -1,1 +1,14 @@
 This is the OFFICIAL Ruby Facets Wiki Wiki.
+
+== Contributing to Facets
+
+The widely accepted practice of contributing to GitHub projects entails:
+
+* Fork rubyworks/facets
+* Create a topic branch: <code>git checkout -b my_fix</code>
+* Make your changes
+* Push your branch: <code>git push origin my_fix</code>
+* Open an Issue referencing your branch.
+* Please do not push to `master` on your fork!
+
+Following this procedure will make everyone’s life easier.
