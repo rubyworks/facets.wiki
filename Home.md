@@ -1,5 +1,7 @@
 This is the OFFICIAL Ruby Facets Wiki Wiki.
 
+[[Contributors]]
+
 ## I Spy
 
 I Spy is a a series of explorations of various parts of Ruby Facets.
