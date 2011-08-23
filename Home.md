@@ -13,7 +13,7 @@ I Spy is a a series of explorations of various parts of Ruby Facets.
 
 * [[TIP: Autoload CORE]]
 * [[TIP: Add CORE to $LOAD_PATH]]
-
+* [[TIP: Facets on Rails]]
 
 ## Contributing to Facets
 
