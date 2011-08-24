@@ -39,6 +39,8 @@ is some form or fashion over the years.
 * Mohammad Khan
 * Robert Klemme
   * Fix for Enumerable#mode.
+* Michael Kohl
+  * Enumerable#zip_map
 * Richard Laugesen
 * Lavir the Whiolet
   * Improved Range#at_rand and added File#ext.
