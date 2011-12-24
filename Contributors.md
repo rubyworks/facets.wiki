@@ -89,6 +89,7 @@ is some form or fashion over the years.
 * **Sandor Szücs**
   * Fixes for String#align_right and #align_left.
   * Improvements to to_hash.rb
+* **Scott Taylor**
 * **Phil Tomson**
 * **Mauro Tortonesi**
   * Fixed issues with duration.rb and date.rb.
