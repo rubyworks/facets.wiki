@@ -84,6 +84,8 @@ is some form or fashion over the years.
 * **Louis J Scoras**
 * **Xavier Shay**
   * Fix for Hash#- method.
+* **Daniel Sheppard**
+  * Array#permutation (which is now in Ruby proper!)
 * **Gavin Sinclair**
   * Many ported methods for Extensions project.
 * **Tilo Sloboda**
