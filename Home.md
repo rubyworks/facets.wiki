@@ -1,6 +1,6 @@
-This is the OFFICIAL Ruby Facets Wiki Wiki.
+Welcome to Ruby Facets User Guide. This is a user-lead resource for learning more about Ruby Facets.
 
-[[Contributors]]
+* [[Contributors]]
 
 ## I Spy
 
