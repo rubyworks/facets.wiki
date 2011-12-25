@@ -6,7 +6,8 @@ If any names are missing from these lists, please let me know and I will correct
 
 * **Mike Burns**
   * Method composition, #* and #^.
-
+* **Matt Kirk**
+  * Hash#url_params.
 
 # Rubyists of Distinction
 
