@@ -5,9 +5,11 @@ If any names are missing from these lists, please let me know and I will correct
 # Recent Contributions
 
 * **Mike Burns**
-  * Method composition, #* and #^.
+  * Method composition, #* and #^
 * **Matt Kirk**
-  * Hash#url_params.
+  * Hash#url_params
+* **Brian Candler**
+  * Denumerable/Denumerator
 
 # Rubyists of Distinction
 
@@ -26,7 +28,7 @@ is some form or fashion over the years.
   * Method composition, #* and #^.
 * **Renald Buter**
 * **Brian Candler**
-  * Provided Enumerator::Filter.
+  * Denumerable/Denumerator
 * **Shashank Date**
 * **Robert Feldt**
 * **Mauricio Fernandez**
