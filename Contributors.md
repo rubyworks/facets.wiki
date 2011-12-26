@@ -30,6 +30,8 @@ is some form or fashion over the years.
 * **Brian Candler**
   * Denumerable/Denumerator
 * **Shashank Date**
+* **Alan Davies**
+  * String#natcmp
 * **Robert Feldt**
 * **Mauricio Fernandez**
 * **Florian Frank**
