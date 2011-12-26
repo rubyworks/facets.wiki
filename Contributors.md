@@ -1,8 +1,14 @@
 Thanks very much to all involved!
 
-If any names are missing from these lists, please let me know and I will correct immediately.
+If you are aware of any specific contributors or contributions missing from these lists, please file an issue report so it can be corrected as soon as possible.
+
+# Project Manager & Primary Developers
+
+* Trans (Thomas Sawyer)
 
 # Recent Contributions
+
+The following developers have recently contributed to the development of Facets.
 
 * **Mike Burns**
   * Method composition, #* and #^
@@ -11,17 +17,26 @@ If any names are missing from these lists, please let me know and I will correct
 * **Brian Candler**
   * Denumerable/Denumerator
 
+# Major Contributions
+
+These person's efforts have contributed a great deal to Ruby Facets thanks to their own collection's of core extensions.
+
+* **Paul Brannan**
+  * Ruby Treasures
+* **David Heinemeier Hansson**
+  * ActiveSupport
+* **Gavin Sinclair**
+  * Extensions
+
 # Rubyists of Distinction
 
-All of the following persons have contributed to Facets
-is some form or fashion over the years.
+All of the following persons have contributed to Facets in some form or fashion over the years. They are held in the highest regard for their efforts.
 
 * **Thibaut Barrère**
 * **Daniel J. Berger**
 * **Ken Bloom**
-  * For DictionaryMatcher class.
+  * DictionaryMatcher class.
 * **Rich Bradley**
-* **Paul Brannan**
 * **Ronen Barzel**
   * Enumerable#hashify
 * **Mikael Brockman**
@@ -46,8 +61,6 @@ is some form or fashion over the years.
 * **Matthew Harris**
   * Duration class.
 * **Ilmari Heikkinen**
-* **David Heinemeier Hansson**
-  * Methods from ActiveSupport library.
 * **Thomas-Ivo Heinen**
 * **Dave Hoover**
 * **Ara T. Howard**
@@ -58,10 +71,11 @@ is some form or fashion over the years.
   * Enumerable#zip_map
 * **Richard Laugesen**
 * **Lavir the Whiolet**
-  * Improved Range#at_rand and added File#ext.
+  * File#ext.
+  * Improved Range#at_rand
 * **Derek Lewis**
 * **Michel Martens**
-  * CLI parser added to Shellwords based on Clap.
+  * Shellwords CLI parser based on Clap.
 * **MenTaLguY**
   * Future and Promise classes form Lazy library.
 * **Jan Molic**
@@ -73,12 +87,11 @@ is some form or fashion over the years.
 * **Marco Otte-Witte**
   * Fixed return value of Kernel#extend.
 * **Roger Pack**
-  * Added generational depth to Class#descendants.
+  * Depth argument for Class#descendants.
 * **Jeena Paradies**
   * Provided INI implementation (moved to Hashery).
 * **Tim Pease**
 * **Alexey Petrushin**
-  * Methods from `ruby-ext` project.
 * **Jonas Pfenniger**
 * **Ryan Platte**
 * **Oliver Renaud**
@@ -87,29 +100,29 @@ is some form or fashion over the years.
 * **Christoph Rippel**
 * **Daniel Schierbeck**
   * Speed improvements to odd? and even?
+* **Josef Schugt**
+  * Math functions.
 * **Louis J Scoras**
 * **Xavier Shay**
   * Fix for Hash#- method.
 * **Daniel Sheppard**
   * Array#permutation (which is now in Ruby proper!)
-* **Gavin Sinclair**
-  * Many ported methods for Extensions project.
 * **Tilo Sloboda**
 * **Sandor Szücs**
   * Fixes for String#align_right and #align_left.
-  * Improvements to to_hash.rb
+  * Improvements to `to_hash.rb`.
 * **Scott Taylor**
 * **Phil Tomson**
 * **Mauro Tortonesi**
   * Fixed issues with duration.rb and date.rb.
 * **Peter Vanbroekhoven**
 * **Jean-Denis Vauguet**
-  *  Added Pathname#visit.
+  * Pathname#visit
 * **Erik Veenstra**
   * Improvements to Enumerable#partition_by and #cluster_by.
 * **Jim Weirich**
 * **Why The Lucky Stiff**
-  * Methods from `metaid` library.
+  * Methods from `metaid.rb`.
 * **Jeff Wood**
 * **Austin Ziegler**
   * Good advice.
