@@ -22,6 +22,8 @@ is some form or fashion over the years.
   * For DictionaryMatcher class.
 * **Rich Bradley**
 * **Paul Brannan**
+* **Ronen Barzel**
+  * Enumerable#hashify
 * **Mikael Brockman**
 * **Jamis Buck**
 * **Mike Burns**
