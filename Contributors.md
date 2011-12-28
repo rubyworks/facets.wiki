@@ -21,9 +21,12 @@ The following developers have recently contributed to the development of Facets.
 
 These individuals have submitted accepted pull requests.
 
+
 # Rubyists of Distinction
 
 All of the following persons have contributed to Facets in some form or fashion over the years. They are held in the highest regard for their efforts.
+
+Note, that contribution details are a recent addition and incomplete, so they are not remotely indicative of actual level of contribution.
 
 * **Thibaut Barrère**
 * **Daniel J. Berger**
@@ -39,12 +42,16 @@ All of the following persons have contributed to Facets in some form or fashion 
 * **Renald Buter**
 * **Brian Candler**
   * Denumerable/Denumerator
+* **Nick Caruso**
 * **Shashank Date**
 * **Alan Davies**
   * String#natcmp
+* **Evgeniy Dolzhenko**
+* **Andrew Dudzik**
 * **Robert Feldt**
 * **Mauricio Fernandez**
 * **Florian Frank**
+* **Andy Freeman**
 * **Hal Fulton**
 * **Noah Gibbs**
   * Helped complete ports from Extensions project.
@@ -76,6 +83,8 @@ All of the following persons have contributed to Facets in some form or fashion 
 * **Jan Molic**
   * Dictionary class (moved to Hashery project)
 * **George Moschovitis**
+* **Tomasz Muras**
+* **Dave Myron**
 * **Michael Neumann**
 * **Benjamin David Oakes**
   * String#- method.
@@ -121,18 +130,6 @@ All of the following persons have contributed to Facets in some form or fashion 
 * **Jeff Wood**
 * **Austin Ziegler**
   * Good advice.
-
-# Bug Reports
-
-The following developers have reported some bugs that led to corrections.
-Special thanks to them for taking the time to file a report.
-
-* **Nick Caruso**
-* **Evgeniy Dolzhenko**
-* **Andy Freeman**
-* **Tomasz Muras**
-* **Dave Myron**
-
 
 # Founding Contributions
 
