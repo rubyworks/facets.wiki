@@ -29,9 +29,7 @@ These individuals have submitted accepted pull requests.
 
 # Rubyists of Distinction
 
-All of the following persons have contributed to Facets in some form or fashion over the years. They are held in the highest regard for their efforts.
-
-Note, that contribution details are a recent addition and incomplete, so they are not remotely indicative of actual level of contribution.
+All of the following persons have contributed to Facets in some form or fashion, whether simple bug report or major contribution, this list simply recognizes all those that have helped. They are held in the highest regard for their efforts.
 
 * **Thibaut Barrère**
 * **Daniel J. Berger**
@@ -56,6 +54,7 @@ Note, that contribution details are a recent addition and incomplete, so they ar
 * **Noah Gibbs**
 * **Michael Granger**
 * **Florian Gross**
+* **Guillaume Laville**
 * **Sean O'Halpin**
 * **Michael Harmer**
 * **Matthew Harris**
@@ -93,10 +92,12 @@ Note, that contribution details are a recent addition and incomplete, so they ar
 * **Xavier Shay**
 * **Daniel Sheppard**
 * **Tilo Sloboda**
+* **Gianluigi Spagnuolo**
 * **Sandor Szücs**
 * **Scott Taylor**
 * **Phil Tomson**
 * **Mauro Tortonesi**
+* **Pavel Valodzka
 * **Peter Vanbroekhoven**
 * **Jean-Denis Vauguet**
 * **Erik Veenstra**
