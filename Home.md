@@ -1,5 +1,6 @@
 Welcome to Ruby Facets User Guide. This is a user-lead resource for learning more about Ruby Facets.
 
+* [[Acknowledgments]]
 * [[Contributors]]
 
 ## I Spy
