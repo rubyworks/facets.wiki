@@ -17,7 +17,7 @@ The following developers have recently contributed to the development of Facets.
 * **Brian Candler**
   * Denumerable/Denumerator
 
-# Code Committers
+# Committed Contributors
 
 These individuals have submitted accepted pull requests.
 
@@ -25,6 +25,7 @@ These individuals have submitted accepted pull requests.
 
 * **Noah Gibbs**
   * Helped ports methods from Extensions project.
+* Sandor Szücs
 
 
 # Rubyists of Distinction
@@ -97,7 +98,7 @@ All of the following persons have contributed to Facets in some form or fashion,
 * **Scott Taylor**
 * **Phil Tomson**
 * **Mauro Tortonesi**
-* **Pavel Valodzka
+* **Pavel Valodzka**
 * **Peter Vanbroekhoven**
 * **Jean-Denis Vauguet**
 * **Erik Veenstra**
