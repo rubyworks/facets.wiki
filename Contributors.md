@@ -17,16 +17,9 @@ The following developers have recently contributed to the development of Facets.
 * **Brian Candler**
   * Denumerable/Denumerator
 
-# Major Contributions
+# Code Committers
 
-These person's efforts have contributed a great deal to Ruby Facets thanks to their own collection's of core extensions.
-
-* **Paul Brannan**
-  * Ruby Treasures
-* **David Heinemeier Hansson**
-  * ActiveSupport
-* **Gavin Sinclair**
-  * Extensions
+These individuals have submitted accepted pull requests.
 
 # Rubyists of Distinction
 
@@ -58,6 +51,8 @@ All of the following persons have contributed to Facets in some form or fashion 
 * **Michael Granger**
 * **Florian Gross**
 * **Sean O'Halpin**
+* **Michael Harmer**
+  * Documentation improvements.
 * **Matthew Harris**
   * Duration class.
 * **Ilmari Heikkinen**
@@ -127,7 +122,7 @@ All of the following persons have contributed to Facets in some form or fashion 
 * **Austin Ziegler**
   * Good advice.
 
-# Bug Reports / Fixes
+# Bug Reports
 
 The following developers have reported some bugs that led to corrections.
 Special thanks to them for taking the time to file a report.
@@ -138,8 +133,12 @@ Special thanks to them for taking the time to file a report.
 * **Tomasz Muras**
 * **Dave Myron**
 
-# Documentation Updates
 
-The following contributor help improve the documentation.
+# Founding Contributions
 
-* **Michael Harmer**
+These person's efforts have contributed a great deal to Ruby Facets thanks to their own collection's of core extensions.
+
+* **Paul Brannan**
+  * Ruby Treasures
+* **Gavin Sinclair**
+  * Extensions
