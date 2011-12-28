@@ -9,7 +9,7 @@ These person's efforts have contributed a great deal to Ruby Facets thanks to th
 * **Gavin Sinclair**
   * Extensions
 
-# Dedicated Contributors
+# Dedicated Developers
 
 A few individuals have given significant time to the project over the years.
 
