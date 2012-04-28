@@ -10,6 +10,8 @@ If you are aware of any specific contributors or contributions missing from thes
 
 The following developers have recently contributed to the development of Facets.
 
+* **Lucapette**
+  * Documentation fixes
 * **Mike Burns**
   * Method composition, #* and #^
 * **Matt Kirk**
@@ -23,6 +25,8 @@ These individuals have submitted accepted pull requests.
 
 (Under Construction)
 
+* **Lucapette**
+  * Documentation fixes
 * **Noah Gibbs**
   * Helped ports methods from Extensions project.
 * Sandor Szücs
