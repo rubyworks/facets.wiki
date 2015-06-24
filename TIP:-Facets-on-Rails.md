@@ -7,7 +7,7 @@ This will ensure that Facets is loaded before ActiveSupport, giving ActiveSuppor
 Please help keep this information updated.
 
 
-## In config/application.rb
+## In config/application.rb (OLD WAY)
 
 I recently was told that the preinitializer.rb approach no longer works and that the **solution** is in "config/application.rb" just before
 
