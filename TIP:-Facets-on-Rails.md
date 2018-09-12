@@ -6,6 +6,17 @@ This will ensure that Facets is loaded before ActiveSupport, giving ActiveSuppor
 
 Please help keep this information updated.
 
+### Cherry picking classes/methods
+
+In the gemfile:
+
+`gem 'facets', require: false`
+
+In boot.rb
+
+
+    ...
+    require 'facets/xxx'
 
 ## In config/application.rb (OLD WAY)
 
